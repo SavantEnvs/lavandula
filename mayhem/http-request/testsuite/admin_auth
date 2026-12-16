@@ -1,0 +1,4 @@
+GET /admin HTTP/1.1
+Host: localhost
+Authorization: Basic YWRtaW46cGFzc3dvcmQ=
+

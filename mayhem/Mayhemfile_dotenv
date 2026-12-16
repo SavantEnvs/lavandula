@@ -1,0 +1,9 @@
+project: savantenvs/lavandula
+target: dotenv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dotenv/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dotenv
+    libfuzzer: true
+    timeout: 5

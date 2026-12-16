@@ -1,0 +1,3 @@
+A=hello
+DATABASE_URL="postgres://u:p@h/db"
+PORT=3000

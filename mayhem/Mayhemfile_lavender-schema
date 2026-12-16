@@ -1,0 +1,9 @@
+project: savantenvs/lavandula
+target: lavender-schema
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lavender-schema/testsuite
+cmds:
+  - cmd: /mayhem/lavender_schema @@
+    afl: true
+    timeout: 5

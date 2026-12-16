@@ -1,0 +1,3 @@
+KEY = "quoted value"
+NUM=12.5
+EMPTY=""
